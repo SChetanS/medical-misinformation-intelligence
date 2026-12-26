@@ -1,0 +1,6 @@
+modality,claim,biobert_prediction,biobert_confidence,rag_verdict,verified_direct_studies,evidence_count,final_status
+text,Vitamin D supplementation reduces the risk of respiratory infections.,Supported,0.6126350164413452,Not Enough Information,2,2,Provisional evidence assessment available
+text,Smoking increases the risk of lung cancer.,Supported,0.6798592805862427,Not Enough Information,0,0,Evidence assessment pending
+text,Vaccination can reduce the risk of infectious diseases.,Supported,0.6944894194602966,Not Enough Information,0,0,Evidence assessment pending
+text,Antibiotics are effective against viral infections.,Supported,0.6050394177436829,Not Enough Information,0,0,Evidence assessment pending
+text,Regular physical activity can improve cardiovascular health.,Supported,0.6922667026519775,Not Enough Information,0,0,Evidence assessment pending

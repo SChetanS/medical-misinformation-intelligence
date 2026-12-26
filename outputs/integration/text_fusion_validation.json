@@ -1,0 +1,9 @@
+{
+    "component": "Text BioBERT + RAG",
+    "validation_status": "PASS",
+    "claims_checked": 5,
+    "claims_passed": 5,
+    "claims_failed": 0,
+    "validation_file": "/content/drive/MyDrive/Medical_Misinformation_Project/outputs/integration/text_fusion_validation.csv",
+    "note": "Structural validation only; does not establish scientific correctness or generalization."
+}

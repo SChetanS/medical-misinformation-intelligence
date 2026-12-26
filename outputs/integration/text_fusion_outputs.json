@@ -1,0 +1,131 @@
+[
+    {
+        "modality": "text",
+        "claim": "Vitamin D supplementation reduces the risk of respiratory infections.",
+        "prediction": "Supported",
+        "confidence": 0.6126350164413452,
+        "class_probabilities": {
+            "Supported": 0.6126350164413452,
+            "Not Enough Information": 0.11034020781517029,
+            "Refuted": 0.2770247161388397
+        },
+        "rag": {
+            "verdict": "Not Enough Information",
+            "reason": "Reviewed direct evidence does not establish a statistically significant overall preventive benefit.",
+            "verified_direct_studies": 2,
+            "evidence": [
+                {
+                    "title": "Effect of Daily Vitamin D Supplementation on Risk of Upper Respiratory Infection in Older Adults: A Randomized Controlled Trial.",
+                    "source": "Europe PMC",
+                    "pmid": null,
+                    "doi": null,
+                    "study_type": "Randomized trial secondary analysis",
+                    "finding": "No significant overall effect; OR: 0.96 (CI 0.86–1.06)",
+                    "verification_status": "Abstract reviewed"
+                },
+                {
+                    "title": "Vitamin D supplementation to prevent acute respiratory infections: systematic review and meta-analysis of stratified aggregate data.",
+                    "source": "Europe PMC",
+                    "pmid": null,
+                    "doi": null,
+                    "study_type": "Systematic review and meta-analysis",
+                    "finding": "No statistically significant overall reduction; OR: 0.94 (CI 0.88–1.00); p-value: 0.057",
+                    "verification_status": "Previously reviewed; verify full publication before final citation"
+                }
+            ],
+            "limitations": [
+                "Only reviewed direct prevention evidence was considered.",
+                "The retrieved literature is not necessarily exhaustive.",
+                "Meta-analyses may contain overlapping primary trials.",
+                "Observational associations do not establish supplementation efficacy.",
+                "Nonsignificant results do not prove absence of an effect.",
+                "The 2025 meta-analysis citation requires final publication verification."
+            ]
+        },
+        "final_status": "Provisional evidence assessment available"
+    },
+    {
+        "modality": "text",
+        "claim": "Smoking increases the risk of lung cancer.",
+        "prediction": "Supported",
+        "confidence": 0.6798592805862427,
+        "class_probabilities": {
+            "Supported": 0.6798592805862427,
+            "Not Enough Information": 0.09080275148153305,
+            "Refuted": 0.22933799028396606
+        },
+        "rag": {
+            "verdict": "Not Enough Information",
+            "reason": "No claim-specific verified evidence assessment was supplied. A BioBERT prediction alone cannot establish factual truth.",
+            "verified_direct_studies": 0,
+            "evidence": [],
+            "limitations": [
+                "No claim-specific detailed evidence assessment was available in the current test output."
+            ]
+        },
+        "final_status": "Evidence assessment pending"
+    },
+    {
+        "modality": "text",
+        "claim": "Vaccination can reduce the risk of infectious diseases.",
+        "prediction": "Supported",
+        "confidence": 0.6944894194602966,
+        "class_probabilities": {
+            "Supported": 0.6944894194602966,
+            "Not Enough Information": 0.08683578670024872,
+            "Refuted": 0.21867482364177704
+        },
+        "rag": {
+            "verdict": "Not Enough Information",
+            "reason": "No claim-specific verified evidence assessment was supplied. A BioBERT prediction alone cannot establish factual truth.",
+            "verified_direct_studies": 0,
+            "evidence": [],
+            "limitations": [
+                "No claim-specific detailed evidence assessment was available in the current test output."
+            ]
+        },
+        "final_status": "Evidence assessment pending"
+    },
+    {
+        "modality": "text",
+        "claim": "Antibiotics are effective against viral infections.",
+        "prediction": "Supported",
+        "confidence": 0.6050394177436829,
+        "class_probabilities": {
+            "Supported": 0.6050394177436829,
+            "Not Enough Information": 0.11588554084300995,
+            "Refuted": 0.2790749967098236
+        },
+        "rag": {
+            "verdict": "Not Enough Information",
+            "reason": "No claim-specific verified evidence assessment was supplied. A BioBERT prediction alone cannot establish factual truth.",
+            "verified_direct_studies": 0,
+            "evidence": [],
+            "limitations": [
+                "No claim-specific detailed evidence assessment was available in the current test output."
+            ]
+        },
+        "final_status": "Evidence assessment pending"
+    },
+    {
+        "modality": "text",
+        "claim": "Regular physical activity can improve cardiovascular health.",
+        "prediction": "Supported",
+        "confidence": 0.6922667026519775,
+        "class_probabilities": {
+            "Supported": 0.6922667026519775,
+            "Not Enough Information": 0.0853293165564537,
+            "Refuted": 0.22240403294563293
+        },
+        "rag": {
+            "verdict": "Not Enough Information",
+            "reason": "No claim-specific verified evidence assessment was supplied. A BioBERT prediction alone cannot establish factual truth.",
+            "verified_direct_studies": 0,
+            "evidence": [],
+            "limitations": [
+                "No claim-specific detailed evidence assessment was available in the current test output."
+            ]
+        },
+        "final_status": "Evidence assessment pending"
+    }
+]

@@ -1,0 +1,6 @@
+claim_number,claim,required_fields,valid_modality,valid_prediction,valid_confidence,valid_probability_classes,probabilities_sum_to_one,valid_rag_structure,evidence_count_matches,all_checks_passed
+1,Vitamin D supplementation reduces the risk of respiratory infections.,True,True,True,True,True,True,True,True,True
+2,Smoking increases the risk of lung cancer.,True,True,True,True,True,True,True,True,True
+3,Vaccination can reduce the risk of infectious diseases.,True,True,True,True,True,True,True,True,True
+4,Antibiotics are effective against viral infections.,True,True,True,True,True,True,True,True,True
+5,Regular physical activity can improve cardiovascular health.,True,True,True,True,True,True,True,True,True

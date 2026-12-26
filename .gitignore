@@ -245,3 +245,23 @@ data/external/*
 
 # Generated outputs
 outputs/*
+
+# Selected text component integration artifacts
+!outputs/integration/
+outputs/integration/*
+!outputs/integration/text_fusion_interface.json
+!outputs/integration/text_fusion_outputs.json
+!outputs/integration/text_fusion_outputs.csv
+!outputs/integration/text_fusion_validation.json
+!outputs/integration/text_fusion_validation.csv
+
+# Selected text RAG artifacts
+!outputs/text/
+!outputs/text/rag/
+outputs/text/rag/*
+!outputs/text/rag/text_component_manifest.json
+!outputs/text/rag/text_component_finalization.json
+!outputs/text/rag/final_consistency_check.csv
+!outputs/text/rag/multi_claim_test_results.json
+!outputs/text/rag/evidence_grounded_verdict.json
+!outputs/text/rag/evidence_grounded_explanation.json

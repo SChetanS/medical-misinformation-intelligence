@@ -1,0 +1,42 @@
+{
+    "component": "Text BioBERT + RAG",
+    "status": "Prototype implementation completed",
+    "finalized_at_utc": "2026-12-26T17:23:52.654640+00:00",
+    "completed_work": [
+        "HealthFC claim-only BioBERT baseline",
+        "Evidence-aware BioBERT training and evaluation",
+        "Europe PMC evidence retrieval",
+        "Evidence ranking and structured assessment",
+        "Provisional evidence-grounded verdict generation",
+        "Evidence-grounded explanation generation",
+        "Integrated text verification inference",
+        "Multi-claim functional smoke test",
+        "Paired claim-evidence inference sanity test",
+        "Final consistency comparison"
+    ],
+    "validation": {
+        "claim_only_prediction": "Supported",
+        "paired_input_prediction": "Refuted",
+        "paired_input_confidence": 0.6595,
+        "rag_verdict": "Not Enough Information",
+        "verified_direct_studies": 2,
+        "consistency_check": "Executed successfully"
+    },
+    "limitations": [
+        "The multi-claim test is a functional smoke test, not generalization validation.",
+        "The evidence-aware prediction is not a calibrated factual probability.",
+        "The RAG evidence set is limited and the verdict is provisional.",
+        "Nonsignificant findings do not establish absence of an effect.",
+        "Automated retrieval and evidence-quality assessment require broader validation."
+    ],
+    "final_artifacts": [
+        "multi_claim_test_results.csv",
+        "multi_claim_test_results.json",
+        "evidence_grounded_verdict.json",
+        "evidence_grounded_explanation.json",
+        "integrated_text_verification.json",
+        "final_consistency_check.csv"
+    ],
+    "consistency_report": "/content/drive/MyDrive/Medical_Misinformation_Project/outputs/text/rag/final_consistency_check.csv",
+    "next_status": "Ready for integration with multimodal project; scientific validation remains ongoing."
+}

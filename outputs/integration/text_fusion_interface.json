@@ -1,0 +1,71 @@
+{
+    "interface_name": "Medical Misinformation Multimodal Integration",
+    "interface_version": "1.0",
+    "component": "text",
+    "model": "BioBERT evidence-aware classifier",
+    "retrieval_source": "Europe PMC",
+    "input_contract": {
+        "claim": {
+            "type": "string",
+            "required": true,
+            "description": "Medical claim extracted or supplied for verification."
+        },
+        "evidence_text": {
+            "type": "string",
+            "required": false,
+            "description": "Retrieved evidence supplied to paired-input BioBERT inference."
+        }
+    },
+    "output_contract": {
+        "modality": "text",
+        "claim": "string",
+        "prediction": {
+            "type": "string",
+            "allowed_values": [
+                "Supported",
+                "Not Enough Information",
+                "Refuted"
+            ]
+        },
+        "confidence": {
+            "type": "float",
+            "range": [
+                0.0,
+                1.0
+            ],
+            "description": "Model confidence, not calibrated factual probability."
+        },
+        "class_probabilities": {
+            "Supported": "float",
+            "Not Enough Information": "float",
+            "Refuted": "float"
+        },
+        "rag": {
+            "verdict": "string",
+            "verified_direct_studies": "integer",
+            "evidence": "array",
+            "limitations": "array"
+        }
+    },
+    "evidence_item_contract": {
+        "title": "string",
+        "source": "string",
+        "pmid": "string or null",
+        "doi": "string or null",
+        "study_type": "string",
+        "finding": "string",
+        "verification_status": "string"
+    },
+    "fusion_guidelines": [
+        "All modality outputs must identify their modality.",
+        "All claims must be represented in a common claim field.",
+        "Preserve each modality's prediction and confidence separately.",
+        "Do not treat model confidence as factual certainty.",
+        "Preserve Not Enough Information as a distinct outcome.",
+        "Do not merge evidence findings without retaining their sources.",
+        "The fusion module must account for missing or unavailable modalities."
+    ],
+    "text_component_status": "Prototype implementation completed",
+    "scientific_validation_status": "Further external and cross-dataset validation required",
+    "created_at_utc": "2026-12-26T17:24:52.347756+00:00"
+}

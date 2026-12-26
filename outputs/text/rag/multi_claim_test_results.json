@@ -1,0 +1,92 @@
+[
+    {
+        "claim": "Vitamin D supplementation reduces the risk of respiratory infections.",
+        "biobert": {
+            "prediction": "Supported",
+            "confidence": 0.6126350164413452,
+            "class_probabilities": {
+                "Supported": 0.6126350164413452,
+                "Not Enough Information": 0.11034020781517029,
+                "Refuted": 0.2770247161388397
+            }
+        },
+        "rag": {
+            "verdict": "Not Enough Information",
+            "reason": "Reviewed direct evidence does not establish a statistically significant overall preventive benefit.",
+            "verified_direct_evidence_count": 2
+        },
+        "final_status": "Provisional evidence assessment available"
+    },
+    {
+        "claim": "Smoking increases the risk of lung cancer.",
+        "biobert": {
+            "prediction": "Supported",
+            "confidence": 0.6798592805862427,
+            "class_probabilities": {
+                "Supported": 0.6798592805862427,
+                "Not Enough Information": 0.09080275148153305,
+                "Refuted": 0.22933799028396606
+            }
+        },
+        "rag": {
+            "verdict": "Not Enough Information",
+            "reason": "No claim-specific verified evidence assessment was supplied. A BioBERT prediction alone cannot establish factual truth.",
+            "verified_direct_evidence_count": 0
+        },
+        "final_status": "Evidence assessment pending"
+    },
+    {
+        "claim": "Vaccination can reduce the risk of infectious diseases.",
+        "biobert": {
+            "prediction": "Supported",
+            "confidence": 0.6944894194602966,
+            "class_probabilities": {
+                "Supported": 0.6944894194602966,
+                "Not Enough Information": 0.08683578670024872,
+                "Refuted": 0.21867482364177704
+            }
+        },
+        "rag": {
+            "verdict": "Not Enough Information",
+            "reason": "No claim-specific verified evidence assessment was supplied. A BioBERT prediction alone cannot establish factual truth.",
+            "verified_direct_evidence_count": 0
+        },
+        "final_status": "Evidence assessment pending"
+    },
+    {
+        "claim": "Antibiotics are effective against viral infections.",
+        "biobert": {
+            "prediction": "Supported",
+            "confidence": 0.6050394177436829,
+            "class_probabilities": {
+                "Supported": 0.6050394177436829,
+                "Not Enough Information": 0.11588554084300995,
+                "Refuted": 0.2790749967098236
+            }
+        },
+        "rag": {
+            "verdict": "Not Enough Information",
+            "reason": "No claim-specific verified evidence assessment was supplied. A BioBERT prediction alone cannot establish factual truth.",
+            "verified_direct_evidence_count": 0
+        },
+        "final_status": "Evidence assessment pending"
+    },
+    {
+        "claim": "Regular physical activity can improve cardiovascular health.",
+        "biobert": {
+            "prediction": "Supported",
+            "confidence": 0.6922667026519775,
+            "class_probabilities": {
+                "Supported": 0.6922667026519775,
+                "Not Enough Information": 0.0853293165564537,
+                "Refuted": 0.22240403294563293
+            }
+        },
+        "rag": {
+            "verdict": "Not Enough Information",
+            "reason": "No claim-specific verified evidence assessment was supplied. A BioBERT prediction alone cannot establish factual truth.",
+            "verified_direct_evidence_count": 0
+        },
+        "final_status": "Evidence assessment pending"
+    }
+]

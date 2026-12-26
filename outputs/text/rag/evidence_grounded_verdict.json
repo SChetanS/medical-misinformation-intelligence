@@ -1,0 +1,36 @@
+{
+    "claim": "Vitamin D supplementation reduces the risk of respiratory infections.",
+    "verdict": "Not Enough Information",
+    "reason": "The currently reviewed direct prevention evidence does not demonstrate a statistically significant overall reduction in respiratory infection risk. However, nonsignificant findings do not prove the absence of an effect. The evidence set is limited, and some meta-analyses may include overlapping trials.",
+    "verified_direct_studies": 2,
+    "evidence": [
+        {
+            "title": "Effect of Daily Vitamin D Supplementation on Risk of Upper Respiratory Infection in Older Adults: A Randomized Controlled Trial.",
+            "study_design": "Randomized trial secondary analysis",
+            "effect_measure": "OR",
+            "effect": "0.96",
+            "confidence_interval": "0.86\u20131.06",
+            "p_value": null,
+            "direction": "No significant overall effect",
+            "verification": "Abstract reviewed"
+        },
+        {
+            "title": "Vitamin D supplementation to prevent acute respiratory infections: systematic review and meta-analysis of stratified aggregate data.",
+            "study_design": "Systematic review and meta-analysis",
+            "effect_measure": "OR",
+            "effect": "0.94",
+            "confidence_interval": "0.88\u20131.00",
+            "p_value": "0.057",
+            "direction": "No statistically significant overall reduction",
+            "verification": "Previously reviewed; verify full publication before final citation"
+        }
+    ],
+    "limitations": [
+        "Only reviewed direct prevention evidence was considered.",
+        "The retrieved literature is not necessarily exhaustive.",
+        "Meta-analyses may contain overlapping primary trials.",
+        "Observational associations do not establish supplementation efficacy.",
+        "Nonsignificant results do not prove absence of an effect.",
+        "The 2025 meta-analysis citation requires final publication verification."
+    ]
+}
